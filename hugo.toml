@@ -1,0 +1,18 @@
+baseURL = "https://juanfbgs.github.io/"
+locale = "en-US"
+title = "juanfbgs"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "DevOps interested in Cloud and Cybersecurity."
+  handle = "juanfbgs"   # shown in the terminal prompt: handle@host:~$
+  host = "devops"
+
+[markup.highlight]
+  noClasses = false     # Chroma emits CSS classes; main.css themes them
+  guessSyntax = true
+  lineNos = false
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]

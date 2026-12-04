@@ -1,0 +1,12 @@
+- title: floci-terraform-lab
+  description: A local lab designed to practice and experiment with Terraform.
+  image: img/projects/floci-terraform-lab.svg
+  url: https://github.com/juanfbgs/floci-terraform-lab
+- title: docker-cicd-lab
+  description: Local lab to practice CI/CD.
+  image: img/projects/docker-cicd-lab.svg
+  url: https://github.com/juanfbgs/docker-cicd-lab
+- title: go-k8s
+  description: Go and Kubernetes project using Minikube and GHCR.
+  image: img/projects/go-k8s.svg
+  url: https://github.com/juanfbgs/go-k8s

@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="wrap">
+  <article class="section">
+    <header class="post-head">
+      <h1 class="page-title">{{ .Title }}</h1>
+      {{ if not .Date.IsZero }}
+      <p class="meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+        <span>{{ .ReadingTime }} min read</span>
+      </p>
+      {{ end }}
+    </header>
+    <div class="prose">{{ .Content }}</div>
+    <p class="more"><a href="{{ site.Home.RelPermalink }}#blog">back to blog</a></p>
+  </article>
+</div>
+{{ end }}

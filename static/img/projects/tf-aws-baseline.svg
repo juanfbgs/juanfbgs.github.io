@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+<rect width="800" height="400" fill="#1a1b26"/>
+<rect width="800" height="44" fill="#16161e"/>
+<circle cx="28" cy="22" r="7" fill="#f7768e"/><circle cx="52" cy="22" r="7" fill="#e0af68"/><circle cx="76" cy="22" r="7" fill="#9ece6a"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="28">
+<text x="40" y="120" fill="#9ece6a">$ <tspan fill="#c0caf5">terraform plan</tspan></text>
+<text x="40" y="180" fill="#565f89">Plan: 14 to add, 0 to change</text>
+<text x="40" y="240" fill="#7aa2f7">module.vpc.aws_vpc.main</text>
+<text x="40" y="300" fill="#bb9af7">ok</text>
+</g></svg>

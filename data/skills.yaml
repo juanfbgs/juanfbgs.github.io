@@ -1,0 +1,16 @@
+# icon = Simple Icons slug (https://simpleicons.org). Add the slug to scripts/get-assets.sh too.
+- { name: Linux,          icon: linux }
+- { name: Bash,           icon: gnubash }
+- { name: Docker,         icon: docker }
+- { name: Kubernetes,     icon: kubernetes }
+#- { name: Helm,           icon: helm }
+- { name: Terraform,      icon: terraform }
+#- { name: Ansible,        icon: ansible }
+- { name: GitHub Actions, icon: githubactions }
+#- { name: Argo CD,        icon: argo }
+#- { name: Prometheus,     icon: prometheus }
+#- { name: Grafana,        icon: grafana }
+- { name: AWS,            icon: amazonwebservices }
+#- { name: Nginx,          icon: nginx }
+#- { name: Git,            icon: git }
+- { name: Python,         icon: python }

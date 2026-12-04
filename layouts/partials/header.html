@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="prompt" href="{{ site.Home.RelPermalink }}" aria-label="Home">
+      <span class="p-user">{{ site.Params.handle }}</span><span class="p-at">@</span><span class="p-host">{{ site.Params.host }}</span><span class="p-path">:~</span><span class="p-dollar">$</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="{{ site.Home.RelPermalink }}#about">about</a></li>
+        <li><a href="{{ site.Home.RelPermalink }}#blog">blog</a></li>
+        <li><a href="{{ site.Home.RelPermalink }}#skills">skills</a></li>
+        <li><a href="{{ site.Home.RelPermalink }}#projects">projects</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="toggle" type="button" aria-label="Switch between Tokyo Night and Tokyo Day">
+      <span class="when-night">[night]</span><span class="when-day">[day]</span>
+    </button>
+  </div>
+</header>

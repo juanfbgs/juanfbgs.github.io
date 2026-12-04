@@ -1,0 +1,2 @@
+{{/* Usage: {{ partial "icon.html" "docker" }}  -> expects static/icons/docker.svg (Simple Icons, monochrome) */}}
+{{ with . }}<span class="icon" aria-hidden="true" style="{{ printf "--icon:url(%s)" (printf "icons/%s.svg" . | relURL) | safeCSS }}"></span>{{ end }}

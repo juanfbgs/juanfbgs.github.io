@@ -1,0 +1,52 @@
+{{ define "main" }}
+<div class="wrap">
+
+  {{ with hugo.Data.about }}
+  <section id="about" class="hero">
+    <p class="cmd">whoami</p>
+    <h1>{{ .name }}<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="role">{{ .role }}</p>
+    <div class="bio">{{ .bio | markdownify }}</div>
+    <ul class="socials">
+      {{ range .links }}
+      <li><a href="{{ .url }}" rel="me noopener">{{ partial "icon.html" .icon }}<span>{{ .name }}</span></a></li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  <section id="blog" class="section">
+    <h2 class="section-title">blog</h2>
+    {{ $posts := where site.RegularPages "Section" "blog" }}
+    {{ partial "post-list.html" (first 5 $posts.ByDate.Reverse) }}
+    {{ with site.GetPage "/blog" }}<p class="more"><a href="{{ .RelPermalink }}">all posts</a></p>{{ end }}
+  </section>
+
+  <section id="skills" class="section">
+    <h2 class="section-title">skills</h2>
+    <ul class="skills">
+      {{ range hugo.Data.skills }}
+      <li>{{ partial "icon.html" .icon }}<span>{{ .name }}</span></li>
+      {{ end }}
+    </ul>
+  </section>
+
+  <section id="projects" class="section">
+    <h2 class="section-title">projects</h2>
+    <div class="cards">
+      {{ range hugo.Data.projects }}
+      <article class="card">
+        <a href="{{ .url }}" rel="noopener">
+          {{ with .image }}<img src="{{ . | relURL }}" alt="" width="800" height="400" loading="lazy">{{ end }}
+          <div class="card-body">
+            <h3>{{ .title }}</h3>
+            <p>{{ .description }}</p>
+          </div>
+        </a>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+</div>
+{{ end }}

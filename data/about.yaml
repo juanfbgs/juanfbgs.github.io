@@ -1,0 +1,13 @@
+name: Juan Francisco Burgos
+role: DevOps
+bio: |
+  I'm learning DevOps with Linux, Docker, Terraform, Kubernetes and AWS,
+  and I'm interested in red teaming and offensive security. I practice in
+  labs and CTFs and write about what I learn.
+links:
+  - name: GitHub
+    url: https://github.com/juanfbgs
+    icon: github
+  - name: LinkedIn
+    url: https://linkedin.com/in/juanfburgos
+    icon: linkedin
