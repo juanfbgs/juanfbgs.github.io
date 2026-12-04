@@ -2,9 +2,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
-<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<!-- SVG favicon -->
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+
+<!-- PNG favicons -->
+<link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16x16.png" | relURL }}">
+
+<!-- Legacy favicon -->
+<link rel="shortcut icon" href="{{ "favicon.ico" | relURL }}">
+
+<!-- Apple -->
+<link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | relURL }}">
+
+<!-- Android / PWA -->
+<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
 {{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
 
 {{/* Set the theme before first paint: saved choice, else OS preference */}}
