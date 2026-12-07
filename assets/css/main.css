@@ -199,3 +199,25 @@ pre code { padding: 0; background: none; border: 0; color: var(--fg); }
 .site-footer { margin-top: 3rem; border-top: 1px solid var(--line); background: var(--bg-alt); font: 400 .85rem var(--font-mono); color: var(--muted); }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.25rem; }
 .site-footer a { color: var(--accent); text-underline-offset: .2em; }
+
+/* ---------- scrollbar ---------- */
+/* Standard (Firefox, Chrome 121+, Safari 18.2+) */
+html,
+pre,
+.prose table {
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) var(--bg-alt);
+}
+
+/* Older WebKit/Blink browsers */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--bg-alt); }
+  ::-webkit-scrollbar-thumb {
+    background: var(--muted);
+    border: 2px solid var(--bg-alt);
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+  ::-webkit-scrollbar-corner { background: var(--bg-alt); }
+}
