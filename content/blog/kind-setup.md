@@ -4,7 +4,7 @@ date: 2026-12-03
 description: "Local Kubernetes cluster with Kind."
 ---
 
-### Download tools
+## Install tools
 
 [Docker](https://www.docker.com/get-started/)
 
@@ -12,7 +12,7 @@ description: "Local Kubernetes cluster with Kind."
 
 [Kind](https://kind.sigs.k8s.io/)
 
-### Create a Kubernetes cluster with Kind
+## Create a Kubernetes cluster with Kind
 
 ```yml
 kind: Cluster
@@ -46,7 +46,7 @@ Have a question, bug, or feature request? Let us know! https://kind.sigs.k8s.io/
 ```
 
 
-### Check cluster status
+## Check cluster status
 
 ```bash
 kubectl get nodes
@@ -59,7 +59,7 @@ lab-cluster-worker          Ready    <none>          2m56s   v1.37.0
 lab-cluster-worker2         Ready    <none>          2m57s   v1.37.0
 ```
 
-### Delete cluster
+## Delete cluster
 
 ```bash
 > kind get clusters
